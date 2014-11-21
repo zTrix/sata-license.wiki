@@ -3,6 +3,6 @@ If you are using SATA License, please add your projects here so we can watch the
 
  - [zTrix/zio](https://github.com/zTrix/zio) - unified io lib for pwning development written in python
  - [msmummy/mpaxos](https://github.com/msmummy/mpaxos) - Another enhanced Paxos implementation in C
- - [https://github.com/zTrix/strapdown](https://github.com/zTrix/strapdown) - Instant and elegant Markdown documents in the browser, with MathJax supports and theme switchable!
+ - [zTrix/strapdown](https://github.com/zTrix/strapdown) - Instant and elegant Markdown documents in the browser, with MathJax supports and theme switchable!
  - [ramlev](https://github.com/cybertk/ramlev) - RAML Example Validator
  - [abao](https://github.com/cybertk/abao) - RAML Testing Tool
