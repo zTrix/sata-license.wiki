@@ -7,4 +7,4 @@ If you are using SATA License, please add your projects here so we can watch the
  - [ramlev](https://github.com/cybertk/ramlev) - RAML Example Validator
  - [abao](https://github.com/cybertk/abao) - RAML Testing Tool
  - [24OI/Standard_Code_Library](https://github.com/24OI/Standard_Code_Library) - Standard_Code_Library
- - [OnlineJudge](https://github.com/QingdaoU/OnlineJudge) Open source online judge based on Python, Django and Docker. 
+ - [OnlineJudge](https://github.com/QingdaoU/OnlineJudge) - Open source online judge based on Python, Django and Docker. 
