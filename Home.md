@@ -6,3 +6,4 @@ If you are using SATA License, please add your projects here so we can watch the
  - [zTrix/strapdown](https://github.com/zTrix/strapdown) - Instant and elegant Markdown documents in the browser, with MathJax supports and theme switchable!
  - [ramlev](https://github.com/cybertk/ramlev) - RAML Example Validator
  - [abao](https://github.com/cybertk/abao) - RAML Testing Tool
+ - [24OI/Standard_Code_Library](https://github.com/24OI/Standard_Code_Library) - Standard_Code_Library
