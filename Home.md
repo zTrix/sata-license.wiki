@@ -8,3 +8,5 @@ If you are using SATA License, please add your projects here so we can watch the
  - [abao](https://github.com/cybertk/abao) - RAML Testing Tool
  - [24OI/Standard_Code_Library](https://github.com/24OI/Standard_Code_Library) - Standard_Code_Library
  - [OnlineJudge](https://github.com/QingdaoU/OnlineJudge) - Open source online judge based on Python, Django and Docker. 
+ - [APlayer](https://github.com/DIYgod/APlayer) - 🍭Wow, such a beautiful HTML5 music player
+ - [DPlayer](https://github.com/DIYgod/DPlayer) - 🍭Wow, such a lovely HTML5 danmaku video player
