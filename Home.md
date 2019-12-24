@@ -10,3 +10,4 @@ If you are using SATA License, please add your projects here so we can watch the
  - [OnlineJudge](https://github.com/QingdaoU/OnlineJudge) - Open source online judge based on Python, Django and Docker. 
  - [APlayer](https://github.com/DIYgod/APlayer) - 🍭Wow, such a beautiful HTML5 music player
  - [DPlayer](https://github.com/DIYgod/DPlayer) - 🍭Wow, such a lovely HTML5 danmaku video player
+ - [win10-ui](https://github.com/yuri2peter/win10-ui) - a beautiful H5 Win-10 ui
