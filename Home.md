@@ -1,6 +1,7 @@
 
 If you are using SATA License, please add your projects here so we can watch the community grow.
 
+ - [hexo-theme-ayer](https://github.com/Shen-Yu/hexo-theme-ayer) - :whale2: a clean and elegant theme for Hexo.
  - [zTrix/zio](https://github.com/zTrix/zio) - unified io lib for pwning development written in python
  - [msmummy/mpaxos](https://github.com/msmummy/mpaxos) - Another enhanced Paxos implementation in C
  - [zTrix/strapdown](https://github.com/zTrix/strapdown) - Instant and elegant Markdown documents in the browser, with MathJax supports and theme switchable!
