@@ -17,3 +17,4 @@ If you are using SATA License, please add your projects here so we can watch the
  - [hexo-theme-yun](https://github.com/YunYouJun/hexo-theme-yun) - ☁️ A fast & light & lovely theme for Hexo.
  - [pinyin-match](https://github.com/xmflswood/pinyin-match) - 高效的js拼音匹配库
  - [alfred-timeconvertor](https://github.com/kongtianyi/alfred-timeconvertor) - An alfred workflow that do time convert, including i18n features.
+ - [GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) - A subscription repository by AdproTeam.
