@@ -19,3 +19,4 @@ If you are using SATA License, please add your projects here so we can watch the
  - [alfred-timeconvertor](https://github.com/kongtianyi/alfred-timeconvertor) - An alfred workflow that do time convert, including i18n features.
  - [GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) - A GKD subscription repository by AdproTeam.
  - [CB-X2-Jun/Github_Proxy](https://github.com/CB-X2-Jun/Github_Proxy) - 快速 GitHub 代理加速器.
+ - [CB-X2-Jun/katex-editor](https://github.com/CB-X2-Jun/katex-editor) - 简单的 KaTeX 编辑+预览网站.
