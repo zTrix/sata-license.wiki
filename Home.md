@@ -18,3 +18,4 @@ If you are using SATA License, please add your projects here so we can watch the
  - [pinyin-match](https://github.com/xmflswood/pinyin-match) - 高效的js拼音匹配库
  - [alfred-timeconvertor](https://github.com/kongtianyi/alfred-timeconvertor) - An alfred workflow that do time convert, including i18n features.
  - [GKD_subscription](https://github.com/Adpro-Team/GKD_subscription) - A GKD subscription repository by AdproTeam.
+ - [CB-X2-Jun/Github_Proxy](https://github.com/CB-X2-Jun/Github_Proxy) - 快速 GitHub 代理加速器.
